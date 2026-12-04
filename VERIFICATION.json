@@ -1,0 +1,11 @@
+{
+ "service": "pii-redactor",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 14 passed in 1.33s ==============================",
+ "test_files": 1,
+ "seconds": 2.78,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": []
+}
